@@ -1,0 +1,63 @@
+﻿.shop{
+	flex-flow: row wrap;
+}
+
+.card {
+	border: 0.2em solid aqua;
+	border-radius: 1em 1em;
+	width: fit-content;
+	max-width: 25em;
+	min-height: 20em;
+}
+
+	.card h3 {
+		margin-top: 0px;
+		padding-top: 0px;
+	}
+
+	.card p, .card h3 {
+		margin-inline: 0.4em;
+	}
+
+.description {
+	text-align: center;
+	width: fit-content;
+}
+
+.image {
+	max-width: 5em;
+	min-height: 5em;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
+
+.category {
+	padding-bottom: 0px;
+	margin-bottom: 0px;
+	font-size: 0.87em;
+	color: #2d3a38;
+}
+
+.footer {
+	height: 40%;
+	align-self: flex-end;
+	width: 90%;
+	padding: 0.3em;
+}
+
+	.footer button {
+		border-radius: 0.67em;
+		max-height: 3em;
+	}
+
+		.footer button:hover {
+			background-color: white;
+			cursor: grab;
+		}
+
+.price:before {
+	content: '€';
+}
+
+
