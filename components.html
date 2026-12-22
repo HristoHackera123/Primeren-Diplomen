@@ -9,7 +9,7 @@
 </head>
 <body>
     <img src="images/microcontroller.jpg" id="background-image" />
-    <div id="top-bar">
+    <nav id="top-bar">
         <div class="top">
             <p id="logo">logo</p>
             <span class="searchbar">
@@ -17,82 +17,136 @@
                 <button> търсене </button>
             </span>
             <span class="right">
-                <a href="#"> Вход </a>
+                <a href="login.html"> Вход </a>
+                <a href="register.html">Регистрация </a>
             </span>
         </div>
         <div class="bottom">
             <a href="home.html">Начало</a>
             <a href="components.html">Електронни елементи</a>
             <a href="circuits.html">Модули и развойни платки</a>
-            <a href="#">Контакти</a>
+            <a href="contacts.html">Контакти</a>
         </div>
-    </div>
-    <div class="flex-center">
+    </nav>
+    <div class="outside-div">
+        <div class="categories">
+            <div>
+                <h1>Вид елемент</h1>
+                <ul>
+                    <li>
+                        <button>Пасивни</button>
+                    </li>
+                    <li>
+                        <button>Активни</button>
+                    </li>
+                    <li>
+                        <button>Електро-механични</button>
+                    </li>
+                </ul>
+            </div>
+            <div>
+                <h1>Компоненти</h1>
+                <ul>
+                    <li>
+                        <button>Резистори</button>
+                        <ul>
+                            <li>
+                                <button>Под 100&#8486;</button>
+                            </li>    
+                            <li>
+                                <button>Над 100&#8486;</button>
+                            </li>
+                        </ul>
+                    <li>
+                        <button>Транзистори</button>
+                    </li>
+                    <li>
+                        <button>Релета</button>
+                    </li>
+                    <li>
+                        <button>Кондензатори</button>
+                    </li>
+                    <li>
+                        <button>Диоди</button>
+                    </li>
+                    <li>
+                        <button>Push бутони</button>
+                    </li>
+                </ul>
+            </div>
+        </div>
         <main class="shop flex-evenly">
             <div class="card">
                 <img src="images/resistor.png" class="image" />
                 <h3>
-                    Резистори 10Ohm
+                    Резистори 10&#8486;
                 </h3>
                 <p class="category">
-                    Компоненти
+                    Пасивен // Резистор // Резистор под 100&#8486;
                 </p>
                 <p class="description">
-                    20 10Ohm резистора
+                    20x 10&#8486; резистора
                 </p>
-                <hr />
-                <div class="footer flex-between">
-                    <p class="price">
-                        3.99
-                    </p>
-                    <button>
-                        Купи
 
-                    </button>
+                <div class="footer">
+                    <hr />
+                    <div class="flex-between">
+                        <p class="price">
+                            3.99
+                        </p>
+                        <button>
+                            Купи
+
+                        </button>
+                    </div>
                 </div>
             </div>
             <div class="card">
-                <img src="images/nano.png" class="image" />
+                <img src="images/relay.png" class="image" />
                 <h3>
-                    Arduino Nano
+                    Реле
                 </h3>
                 <p class="category">
-                    Arduino // Микроконтролер
+                    Електро-механичен // Реле
                 </p>
                 <p class="description">
-                    Разновидност на Uno с по-малки размери. 14 диг. пина, 6 ШИМ, 8 Аналогови.
+                    5V реле с 2 канала. Мъжки пинове
                 </p>
-                <hr />
-                <div class="footer flex-between">
-                    <p class="price">
-                        10.99
-                    </p>
-                    <button>
-                        Купи
+                <div class="footer">
+                    <hr />
+                    <div class="flex-between">
+                        <p class="price">
+                            3.99
+                        </p>
+                        <button>
+                            Купи
 
-                    </button>
+                        </button>
+                    </div>
                 </div>
             </div>
             <div class="card">
-                <img src="images/esp32.png" class="image" />
+                <img src="images/transistor.png" class="image" />
                 <h3>
-                    ESP32
+                    Транзистори
                 </h3>
                 <p class="category">
-                    ESP // Микроконтролер
+                    Активен // Транзистор // PNP транзистор
                 </p>
                 <p class="description">
-                    Развойна платка с малки размери и вградени Wi-Fi и Bluetooth възможности. 24 пина
+                    10x BC327-40 PNP транзистор
                 </p>
-                <hr />
-                <div class="footer flex-between">
-                    <p class="price">
-                        10.99
-                    </p>
-                    <button>
-                        Купи
+                <div class="footer">
+                    <hr />
+                    <div class="flex-between">
+                        <p class="price">
+                            3.99
+                        </p>
+                        <button>
+                            Купи
 
-                    </button>
+                        </button>
+                    </div>
                 </div>
             </div>
         </main>

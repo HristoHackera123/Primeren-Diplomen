@@ -12,9 +12,9 @@ html, body, main {
 }
 
 main {
-    display:flex;
+    display: flex;
     flex-flow: column wrap;
-    justify-content:center;
+    justify-content: center;
     width: 86%;
     background-color: #598e7e;
 }
@@ -27,17 +27,48 @@ main {
         margin-left: 1em;
     }
 
+    main h1, h2, h3 {
+        color: #2d3a38;
+    }
+
     main p {
         text-align: justify;
         font-size: 1.3em;
         min-width: 45.2%;
     }
 
+    main a {
+        color: #2d3a38;
+        text-decoration: none;
+        font-size: 1.3em;
+    }
+
+        main a:visited {
+            color: #2d3a38;
+        }
+
+        main a:hover {
+            color: #96e8db;
+            text-decoration: underline;
+        }
+
     main img {
-        min-width: 20em;
+        min-width: 25em;
+        height: auto;
         width: 45%;
         max-width: 30em;
     }
+
+    main button {
+        background: transparent;
+        border: none;
+        font-size: 1.6em;
+    }
+
+        main button:hover {
+            color: #96e8db;
+            text-decoration: underline;
+        }
 
 article {
     margin-top: 1em;
@@ -55,9 +86,10 @@ button {
     cursor: pointer;
 }
 
-.article-reverse{
+.article-reverse {
     flex-flow: row-reverse wrap-reverse;
 }
+
 #top-bar {
     position: sticky;
     top: 0;
@@ -143,17 +175,127 @@ button {
     padding-bottom: 0.3em;
 }
 
+.outside-div {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-flow: row nowrap;
+    gap: 1em;
+}
+
+.shop {
+    width: 78%;
+}
+
+    .shop button:hover {
+        text-decoration: none;
+        background-color: transparent;
+    }
+
+.categories {
+    min-width: 17em;
+    width: 12%;
+    background-color: #2d3a38;
+}
+
+    .categories div {
+        margin-block: 3em;
+    }
+
+    .categories * {
+        color: #70ada4;
+    }
+
+    .categories h1 {
+        text-align: center;
+    }
+
+    .categories button {
+        background: transparent;
+        border: none;
+        font-size: 1.6em;
+    }
+
+        .categories button:hover {
+            color: #96e8db;
+            text-decoration: underline;
+        }
+
+    .categories ul {
+        list-style-position: outside;
+        display: flex;
+        flex-flow: column nowrap;
+        gap: 1em;
+    }
+
+        .categories ul ul {
+            font-size: 0.9em;
+        }
+
+.small-main {
+    position: fixed;
+    display: flex;
+    flex-flow: column wrap;
+    align-content: center;
+    align-items: center;
+    text-align: center;
+    width: 66%;
+    height: 50%;
+}
+
+    .small-main button {
+        width: 12em;
+        font-size: 2em;
+        color: #3d5f60;
+    }
+
+    .small-main p {
+        text-align: center;
+    }
+
+.login-form {
+    width: 34%;
+}
+
+    .login-form * {
+        max-width: 100%;
+    }
+
+    .login-form h1 {
+        margin-left: 0;
+    }
+
+    .login-form input {
+        font-size: 1.3em;
+    }
+
+    .login-form button {
+        width: 100%;
+        color: cyan;
+        border: 0.10em solid #70ada4;
+        color: #3d5f60;
+    }
+
+        .login-form button:hover {
+        }
+
 .flex-center {
     display: flex;
     justify-content: center;
 }
+
 .flex-between {
     display: flex;
     justify-content: space-between;
 }
+
 .flex-evenly {
     display: flex;
     justify-content: space-evenly;
+}
+
+.gap {
+    gap: 1em;
 }
 
 #home-title {
@@ -169,4 +311,28 @@ button {
     position: fixed;
     min-height: 100%;
     min-width: 100%;
+}
+
+@media (max-width: 1000px) {
+
+    main{
+        height: 200%;
+    }
+    .outside-div {
+        flex-flow: column nowrap;
+        align-items: center;
+    }
+
+    .categories {
+        width: 86%;
+    }
+
+        .categories ul {
+            flex-flow: row wrap;
+            justify-content: space-evenly;
+        }
+
+    .login-form, .small-main {
+        top: 21em;
+    }
 }
