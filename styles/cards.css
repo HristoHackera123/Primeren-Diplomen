@@ -12,7 +12,8 @@
     width: fit-content;
     max-width: 25em;
     min-height: 20em;
-    box-shadow: 10px 10px #3d5f60;
+    box-shadow: 2px 4px 20px 0px #3d5f60;
+    
 }
 
     .card h3 {
@@ -46,6 +47,7 @@
 
 .footer {
     position: relative;
+    z-index: 1;
     bottom: 0;
     height: 20%;
     min-height: 3em;

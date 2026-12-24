@@ -1,4 +1,12 @@
-﻿* {
+﻿:root {
+    --main-dark-green: #598e7e;
+    --topbar-dark-green: #2d3a38;
+    --topbar-link: #9ad6cd;
+    --topbar-visited: #70ada4;
+    --topbar-hover: #96e8db;
+}
+
+* {
     box-sizing: border-box;
     font-family: 'Times New Roman', Times, serif;
 }
@@ -12,11 +20,16 @@ html, body, main {
 }
 
 main {
+    padding: 3em;
+    margin: 2vh;
     display: flex;
     flex-flow: column wrap;
     justify-content: center;
     width: 86%;
-    background-color: #598e7e;
+    height: fit-content;
+    background-color: var(--main-dark-green);
+    box-shadow: 2px 4px 20px 0px #3d5f60;
+    border-radius: 5px 5px;
 }
 
     main * {
@@ -28,7 +41,7 @@ main {
     }
 
     main h1, h2, h3 {
-        color: #2d3a38;
+        color: var(--topbar-dark-green);
     }
 
     main p {
@@ -38,17 +51,17 @@ main {
     }
 
     main a {
-        color: #2d3a38;
+        color: var(--topbar-dark-green);
         text-decoration: none;
         font-size: 1.3em;
     }
 
         main a:visited {
-            color: #2d3a38;
+            color: var(--topbar-dark-green);
         }
 
         main a:hover {
-            color: #96e8db;
+            color: var(--topbar-hover);
             text-decoration: underline;
         }
 
@@ -57,6 +70,7 @@ main {
         height: auto;
         width: 45%;
         max-width: 30em;
+        border-radius: 5px 5px;
     }
 
     main button {
@@ -92,30 +106,35 @@ button {
 
 #top-bar {
     position: sticky;
+    z-index: 1000000;
     top: 0;
     right: 0;
     left: 0;
     width: 100%;
     min-height: 5em;
+    min-width: fit-content;
+    padding: 1vmin;
     margin-bottom: 2em;
-    background-color: #2d3a38;
+    background-color: var(--topbar-dark-green);
+    box-shadow: inset 2px 4px 20px 0px #3d5f60;
+    border-radius: 10px 10px;
 }
 
     #top-bar a {
         text-decoration: none;
-        color: #9ad6cd;
+        color: var(--topbar-link);
         border: solid 0.05em transparent;
         border-radius: 5em 5em;
         padding: 0.4em;
     }
 
         #top-bar a:visited {
-            color: #70ada4;
+            color: var(--topbar-visited);
         }
 
         #top-bar a:hover {
-            color: #96e8db;
-            border: solid 0.05em #9ad6cd;
+            color: var(--topbar-hover);
+            border: solid 0.05em var(--topbar-hover);
         }
 
 .top {
@@ -158,13 +177,13 @@ button {
     }
 
     .searchbar button {
-        background-color: #9ad6cd;
-        border: 0.05em solid #9ad6cd;
+        background-color: var(--topbar-hover);
+        border: 0.05em solid var(--topbar-hover);
     }
 
         .searchbar button:hover {
-            background-color: #70ada4;
-            border: 0.05em solid #70ada4;
+            background-color: var(--topbar-visited);
+            border: 0.05em solid var(--topbar-visited);
         }
 
 .bottom {
@@ -195,7 +214,10 @@ button {
 .categories {
     min-width: 17em;
     width: 12%;
+    min-height: fit-content;
+    border-radius: 10px 10px;
     background-color: #2d3a38;
+    box-shadow: 2px 4px 20px 0px #3d5f60;
 }
 
     .categories div {
@@ -232,6 +254,43 @@ button {
             font-size: 0.9em;
         }
 
+.table-main {
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: space-around;
+    width: fit-content;
+}
+
+table {
+    border-collapse: collapse;
+    margin: 0;
+}
+
+    table * {
+        font-size: 1.10em;
+        margin: 0;
+        padding-inline: 1vw;
+    }
+    table a{
+        font-size: 1em;
+    }
+    table a:hover{
+        color: var(--topbar-dark-green);
+    }
+tbody {
+    color: var(--topbar-dark-green);
+    background-color: #75a09a;
+}
+
+tr:nth-child(even) {
+    background-color: #5f8e87;
+}
+
+td, th {
+    margin: 0;
+    border: 1px solid;
+}
+
 .small-main {
     position: fixed;
     display: flex;
@@ -241,6 +300,7 @@ button {
     text-align: center;
     width: 66%;
     height: 50%;
+    min-height: fit-content;
 }
 
     .small-main button {
@@ -254,11 +314,13 @@ button {
     }
 
 .login-form {
-    width: 34%;
+    width: 34vw;
+    min-width: fit-content;
+    padding-inline: 3em;
 }
 
     .login-form * {
-        max-width: 100%;
+        border-collapse: collapse;
     }
 
     .login-form h1 {
@@ -270,7 +332,6 @@ button {
     }
 
     .login-form button {
-        width: 100%;
         color: cyan;
         border: 0.10em solid #70ada4;
         color: #3d5f60;
@@ -278,6 +339,8 @@ button {
 
         .login-form button:hover {
         }
+
+
 
 .flex-center {
     display: flex;
@@ -315,9 +378,11 @@ button {
 
 @media (max-width: 1000px) {
 
-    main{
+    main {
         height: 200%;
+        width: fit-content;
     }
+
     .outside-div {
         flex-flow: column nowrap;
         align-items: center;
@@ -333,6 +398,11 @@ button {
         }
 
     .login-form, .small-main {
-        top: 21em;
+        top: 36vh;
+    }
+
+    .small-main {
+        width: fit-content;
+        flex-flow: nowrap;
     }
 }
